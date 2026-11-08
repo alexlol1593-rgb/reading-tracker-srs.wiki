@@ -1,1 +1,8 @@
-Welcome to the - wiki!
+# Трекер чтения — документация проекта
+
+Лабораторная работа №1. Разработка и управление требованиями к ПО.
+Вариант №7 — «Трекер чтения».
+
+## Навигация
+- [Техническое задание](https://github.com/alexlol1593-rgb/reading-tracker-srs/wiki/Техническое-задание)
+- [Issues — детализация требований и критерии приёмки](https://github.com/alexlol1593-rgb/reading-tracker-srs/issues)
